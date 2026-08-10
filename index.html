@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Menu Principal</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: monospace;
+        background: #0f0f0f;
+        color: #eee;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem;
+      }
+      .container {
+        width: min(100%, 900px);
+      }
+      h1 {
+        text-align: center;
+        margin-bottom: 1.5rem;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 1rem;
+      }
+      .card {
+        background: #1a1a1a;
+        border: 1px solid #444;
+        border-radius: 0.75rem;
+        padding: 1.5rem;
+        text-align: center;
+        min-height: 180px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        box-shadow: 0 0 10px rgba(0,0,0,0.3);
+      }
+      .card h2 {
+        margin: 0 0 0.75rem;
+        font-size: 1.1rem;
+      }
+      .card p {
+        margin: 0 0 1rem;
+        color: #ccc;
+        font-size: 0.95rem;
+      }
+      button {
+        padding: 0.7rem 1rem;
+        border: none;
+        border-radius: 0.5rem;
+        background: #1aafff;
+        color: #000;
+        font-weight: bold;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Seleção de Aplicativos</h1>
+      <div class="grid">
+        <div class="card">
+          <h2>EmulatorJS</h2>
+          <p>Abra o seletor de jogos e rode ROMs com o EmulatorJS.</p>
+          <button onclick="window.location.href='emulatorjs/index.html'">Abrir</button>
+        </div>
+        <div class="card">
+          <h2>Emu</h2>
+          <p>Página externa para o aplicativo Emu.</p>
+          <button onclick="window.location.href='emu/index.html'">Abrir</button>
+        </div>
+        <div class="card">
+          <h2>Outro</h2>
+          <p>Espaço para mais um aplicativo no futuro.</p>
+          <button onclick="alert('Em breve')">Abrir</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
